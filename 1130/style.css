@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.start {
+    width: 100%;
+    height: 100%;
+}
+
+.buttom1 {
+    position: absolute;
+    top: 0;
+    left: 30%;
+    width: 35%;
+    height: 75%;
+}
+
+.buttom2 {
+    position: absolute;
+    top: 22%;
+    left: 35%;
+    width: 30%;
+    height: 55%;
+}
+
+.buttom3 {
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    width: 42%;
+    height: 50%;
+}
+
+.buttom4 {
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    width: 40%;
+    height: 50%;
+}
+
+.buttom5 {
+    position: absolute;
+    top: 15%;
+    left: 26%;
+    width: 44%;
+    height: 50%;
+}
+
+.buttom6 {
+    position: absolute;
+    top: 35%;
+    left: 28%;
+    width: 44%;
+    height: 50%;
+}
+
+.buttom7 {
+    position: absolute;
+    top: 30%;
+    left: 26%;
+    width: 40%;
+    height: 50%;
+}
+
+.buttom8 {
+    position: absolute;
+    top: 30%;
+    left: 33%;
+    width: 40%;
+    height: 40%;
+}
+
+.layer {
+    position: absolute;
+    top: 0%;
+}
+
+
+.p8 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+  
+.p7 {
+    left: 10%;
+    width: 80%;
+    height: 85%;
+    z-index: 1;
+}
+
+.p6 {
+    left: 19%;
+    width: 62%;
+    height: 73%;
+    z-index: 2;
+}
+  
+.p5 {
+    left: 27%;
+    width: 46%;
+    height: 63%;
+    z-index: 3;
+}
+  
+.p4 {
+    left: 34%;
+    width: 32%;
+    height: 54%;
+    z-index: 4;
+}
+  
+.p3 {
+    left: 40%;
+    width: 20%;
+    height: 46%;
+    z-index: 5;
+}
+  
+.p2 {
+    left: 45%;
+    width: 10%;
+    height: 40%;
+    z-index: 6;
+}
+
+.buttom {
+    position: absolute;
+    top: 0%;
+    left: 48%;
+    width: 4%;
+    height: 35%;
+    z-index: 7;
+}
